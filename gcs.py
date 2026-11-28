@@ -1,7 +1,6 @@
 """
 gcs.py - Ground Control Station: receiver + flight simulator in ONE file.
 
-Put this file in the project root (next to diagram.json and platformio.ini).
 
 Three data sources. You can pick one at start-up with --mode, and switch between them
 at any time with the buttons on the dashboard:
@@ -16,13 +15,7 @@ at any time with the buttons on the dashboard:
     python gcs.py --mode simulator      starts in "simulator" mode (JSBSim needed)
     python gcs.py --demo               same as --mode demo
 
-The dashboard is on http://localhost:8000 (JSON at /data).
 
-Extra options:
-  --http-port N       dashboard port (default 8000)
-  --no-browser        do not open the browser automatically
-  --minutes M         (hybrid, simulator) simulated minutes to run, 0 = until Ctrl+C (default 5)
-  --step S            (hybrid, simulator) simulated seconds between sensor updates
 
 Hybrid and simulator need:  pip install wokwi-client   and   set WOKWI_CLI_TOKEN
 Simulator also needs:       pip install jsbsim         and   jsbsim_flight.py next to this file
